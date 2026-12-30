@@ -1,0 +1,28 @@
+{
+  "name": "ai-native-erp",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @erp/web",
+    "build:web": "npm run build --workspace @erp/web",
+    "lint:web": "npm run lint --workspace @erp/web",
+    "typecheck:web": "npm run typecheck --workspace @erp/web",
+    "dev:api": "npm run start:dev --workspace @erp/api",
+    "build:api": "npm run build --workspace @erp/api",
+    "lint:api": "npm run lint --workspace @erp/api",
+    "test:api": "npm run test --workspace @erp/api",
+    "test:e2e:api": "npm run test:e2e --workspace @erp/api",
+    "test:tenant:integration": "node apps/api/test/run-tenant-integration.mjs",
+    "typecheck:api": "npm run typecheck --workspace @erp/api",
+    "db:generate": "npm run db:generate --workspace @erp/api",
+    "db:migrate": "npm run db:migrate --workspace @erp/api",
+    "db:deploy": "npm run db:deploy --workspace @erp/api",
+    "db:seed": "npm run db:seed --workspace @erp/api"
+  },
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  }
+}
